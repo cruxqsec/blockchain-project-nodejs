@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Blockchain Data</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"> </script>
+    <style>
+        .card:before {
+          content: "";
+          position: absolute;
+          width: 0;
+          height: 0;
+          border-style: solid;
+          border-width: 20px 0 20px 20px;
+          border-color: transparent transparent transparent #f5f5f5;
+          top: 0;
+        }
+
+        .card:after {
+          content: "";
+          position: absolute;
+          width: 0;
+          height: 0;
+          border-style: solid;
+          border-width: 0 20px 20px 20px;
+          border-color: transparent transparent #f5f5f5 transparent;
+          bottom: 0;
+          left: 100%;
+        }
+        
+        .test {
+            background-color: red;
+        }
+
+    </style>
+
+  </head>
+
+  <body>
+    <div class="jumbotron jumbotron-fluid">
+
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-12 text-center">
+            <h1 class="display-4">Node listening on port 
+                <b><span id="port-number"></span></b>
+            </h1>
+            <h2>Connected to <span id="peer-number"></span> nodes</h2>
+            <h3>Network difficulty is <span id="difficulty-number"></span></h2>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container-fluid mt-5">
+      <div class="row">
+        <div class="col-4">
+          <button id="get-block" class="btn btn-primary btn-block">Get latest block</button>
+        </div>
+        <div class="col-4">
+          <button id="get-blockchain" class="btn btn-primary btn-block">Get blockchain</button>
+        </div>
+        <div class="col-4">
+          <button id="mine-block" class="btn btn-primary btn-block">Mine</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid mt-5">
+      <div class="row"></div>
+        <div class="col-lg-64 mx-auto" id="block-cards">
+
+    </div>
+
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
